@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Pietra – Alessandro Cerroni, Scalpellino</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      margin: 0;
+      background-color: #f3e9dd;
+      color: #3c2f2f;
+    }
+
+    header {
+      background-color: #7b5e57;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-family: "Times New Roman", serif;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: #a58b7f;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0.8rem 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #3c2f2f;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #5c4033;
+      margin-bottom: 1.5rem;
+    }
+
+    .bio {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .contact {
+      text-align: center;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #7b5e57;
+      color: white;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ars Pietra – Alessandro Cerroni</h1>
+    <p>Scalpellino artigiano a Viterbo</p>
+  </header>
+
+  <nav>
+    <a href="#chisono">Chi sono</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+
+  <section id="chisono">
+    <h2>Chi sono</h2>
+    <p class="bio">
+      Mi chiamo <strong>Alessandro Cerroni</strong>, sono uno scalpellino di Viterbo con oltre vent’anni di esperienza nella lavorazione della pietra naturale.  
+      Realizzo camini, cornici, fontane e lavatoi con metodi artigianali tradizionali, mantenendo viva la passione per le forme e i materiali antichi.  
+      Ogni creazione nasce dal rispetto della materia e dal desiderio di dare nuova vita alla pietra.
+    </p>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+      <img src="foto1.jpg" alt="Salvator Rosa d'epoca">
+      <img src="foto2.jpg" alt="Cornice in pietra d'epoca">
+      <img src="foto3.jpg" alt="Camino d'epoca">
+      <img src="foto4.jpg" alt="Lavatoio in pietra">
+    </div>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <div class="contact">
+      <p><strong>Alessandro Cerroni</strong></p>
+      <p>01100 Viterbo</p>
+      <p>Cell: <a href="tel:+393385475737">338 547 5737</a></p>
+      <p>Email: 
+        <a href="mailto:cerroni2000@gmail.com">cerroni2000@gmail.com</a> |
+        <a href="mailto:pietranaturale2000@gmail.com">pietranaturale2000@gmail.com</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Ars Pietra – Tutti i diritti riservati
+  </footer>
+
+</body>
+</html>
